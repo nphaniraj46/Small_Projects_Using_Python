@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Stockroom · Inventory</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><header><div><b><svg width="29" height="30" viewBox="0 0 32 32" fill="none" stroke="#a4f3d5" stroke-width="2.4" stroke-linejoin="round"><path d="M16 2 30 9 16 16 2 9Z M2 9V23L16 30 30 23V9 M16 16V30 M9 6 23 13V19"/></svg>Stockroom</b><span>Python &nbsp; / &nbsp; Flask &nbsp; / &nbsp; SQLite</span><button id="reset">Reset demo</button></div></header>
+<main><section><div><small>WAREHOUSE &nbsp; / &nbsp; 01</small><h1>Inventory</h1></div><button class="primary" id="add">＋ Add product</button></section>
+<div class="cards"><article>Products<strong>–</strong></article><article>Units on hand<strong>–</strong></article><article>Low stock<strong>–</strong></article><article>Out of stock<strong>–</strong></article></div>
+<nav><button class="active">Products</button><button>Transactions</button><button>API explorer</button></nav>
+<div class="panel"><div id="tools"><input id="search" type="search" placeholder="Search name or SKU" aria-label="Search name or SKU"><select id="filter" aria-label="Stock status"><option value="all">All statuses</option><option value="available">Available</option><option value="low">Low stock (1–5)</option><option value="out">Out of stock</option></select></div><div id="rows"></div></div>
+<p id="message" role="status"></p><footer>Sample inventory · Changes are private to this browser session and may reset on restart. Use sample data only.</footer></main>
+<dialog><form><h2></h2><div id="fields"></div><p role="alert"></p><section><button type="button" id="cancel">Cancel</button><button class="primary" type="submit">Save</button></section></form></dialog>
+<script src="/static/app.js"></script></body></html>
