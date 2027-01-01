@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: stockroom-inventory
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python -m pytest -q
+    startCommand: gunicorn --workers 1 --threads 4 --bind 0.0.0.0:$PORT 'app:create_app()'
+    healthCheckPath: /health
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
